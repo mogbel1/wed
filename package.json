@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "lenis": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
